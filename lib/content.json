@@ -1,0 +1,2218 @@
+{
+ "jobs": [
+  {
+   "slug": "senior-full-stack-net-developer",
+   "title": "Senior Full Stack .Net Developer",
+   "date": "2026-06-21",
+   "jobType": "",
+   "location": "",
+   "experience": "",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "We are seeking a dedicated full-stack developer to join our growing company. You will be tasked with taking website template files from a designer and creating fully functional websites from them, including developing all of the necessary functionality. Responsibilities include ensuring all relevant website functionality works as expected and that the website displays well on a range of screen resolutions, from mobile to desktop."
+    },
+    {
+     "type": "p",
+     "text": "As a full-stack developer, you will work as part of a team to implement new features, as well as make modifications and fix bugs in existing code. Your duties will include designing and developing layouts, writing code to power the underlying functionality of the website, and developing tests for the code you write."
+    },
+    {
+     "type": "p",
+     "text": "Responsibilities"
+    },
+    {
+     "type": "p",
+     "text": "Below are some of the responsibilities a full-stack developer is expected to assume in their position:"
+    },
+    {
+     "type": "li",
+     "text": "Architect brand-new software solutions to fulfill project requirements"
+    },
+    {
+     "type": "li",
+     "text": "Create, design, and implement layouts for new and existing web pages"
+    },
+    {
+     "type": "li",
+     "text": "Create and maintain database designs for data storage and processing"
+    },
+    {
+     "type": "li",
+     "text": "Maintain legacy code written by other developers, including bug fixes"
+    },
+    {
+     "type": "li",
+     "text": "Integrate external software libraries and APIs into existing projects"
+    },
+    {
+     "type": "p",
+     "text": "Technical Skills and Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Good analytical skills to understand the requirements and lead the team in removing technical roadblocks and perform hands-on coding."
+    },
+    {
+     "type": "li",
+     "text": "Soft skills needed: Self-starter, proactive, approachable, solution-oriented, team player."
+    },
+    {
+     "type": "li",
+     "text": "Good knowledge or working experience in Agile projects."
+    },
+    {
+     "type": "li",
+     "text": "Work experience in designing modules, estimation, and task management both for self and team."
+    },
+    {
+     "type": "li",
+     "text": "Strong troubleshooting skills to resolve technical skills."
+    },
+    {
+     "type": "li",
+     "text": "Strong web development skills, including - .NET Platform(4.8), .Net Core, ASP.NETMVC (4.0 / 5.0), Angular, HTML, HTML 5, and CSS."
+    },
+    {
+     "type": "li",
+     "text": "Strong development language skills - C#, .NET framework concepts. Implementation and OOPs concepts are a must."
+    },
+    {
+     "type": "li",
+     "text": "Very Strong SQL Server skills (includes working with DML, DDL, and Stored procedures)"
+    },
+    {
+     "type": "li",
+     "text": "Strong in services development and hosting for WCF, ASP,.NET Web API."
+    },
+    {
+     "type": "li",
+     "text": "Strong in writing automated unit testing code."
+    },
+    {
+     "type": "li",
+     "text": "Strong in SSIS, SSRS."
+    },
+    {
+     "type": "li",
+     "text": "React with Redux, Typescript, Node JS, Socket IO"
+    },
+    {
+     "type": "li",
+     "text": ".NET Framework & .NET Core 3.1"
+    },
+    {
+     "type": "li",
+     "text": "Azure PaaS services – app services, APIM, Redis, App Insights, etc."
+    },
+    {
+     "type": "li",
+     "text": "Azure SQL and Cosmos (includes working with DML, DDL, and Stored procedures)"
+    },
+    {
+     "type": "li",
+     "text": "DDD with Event-based distributed architecture"
+    },
+    {
+     "type": "li",
+     "text": "Must have working experience in performance-tuning applications using C# and SQL."
+    },
+    {
+     "type": "li",
+     "text": "Must have used application blocks like logging, exception handling, etc."
+    },
+    {
+     "type": "li",
+     "text": "Have worked with 3rd-party web controls."
+    },
+    {
+     "type": "li",
+     "text": "Demonstrate ability to apply Microsoft Practices and patterns."
+    },
+    {
+     "type": "li",
+     "text": "Ability to provide debugging and troubleshooting help."
+    },
+    {
+     "type": "p",
+     "text": "Positions are available at multiple locations in the US. Visa status that allows to work for any employer a huge plus, and will expedite the process! Pay, work type( contract, full-time) and benefits will be decided/negotiated at the time of interview based on experience and historical background."
+    }
+   ],
+   "excerpt": "We are seeking a dedicated full-stack developer to join our growing company. You will be tasked with taking website template files from a designer and creating fully functional websites from them, inc"
+  },
+  {
+   "slug": "front-end-developer-with-react-redux-net-platform",
+   "title": "Front End Developer with React/Redux/.Net Platform",
+   "date": "2026-06-21",
+   "jobType": "",
+   "location": "",
+   "experience": "",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "We are looking for programmers with a keen eye for design for the position of front end developer. Front end developers are responsible for ensuring the alignment of web design and user experience requirements, optimizing web pages for maximum efficiency, and maintaining brand consistency across all web pages, among other duties. Front end developers are required to work in teams alongside back end developers, graphic designers, and user experience designers to ensure all elements of web creation are consistent. This requires excellent communication and interpersonal skills."
+    },
+    {
+     "type": "p",
+     "text": "General Front End Developer Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Determining the structure and design of web pages."
+    },
+    {
+     "type": "li",
+     "text": "Ensuring user experience determines design choices."
+    },
+    {
+     "type": "li",
+     "text": "Developing features to enhance the user experience."
+    },
+    {
+     "type": "li",
+     "text": "Striking a balance between functional and aesthetic design."
+    },
+    {
+     "type": "li",
+     "text": "Ensuring web design is optimized for smartphones."
+    },
+    {
+     "type": "li",
+     "text": "Building reusable code for future use."
+    },
+    {
+     "type": "li",
+     "text": "Optimizing web pages for maximum speed and scalability."
+    },
+    {
+     "type": "li",
+     "text": "Utilizing a variety of markup languages to write web pages."
+    },
+    {
+     "type": "li",
+     "text": "Maintaining brand consistency throughout the design."
+    },
+    {
+     "type": "p",
+     "text": "Technical Skills and Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Good analytical skills to understand the requirements and lead the team in removing technical roadblocks and also perform hands-on coding"
+    },
+    {
+     "type": "li",
+     "text": "Soft skills needed: Self-starter, proactive, approachable, solution-oriented, team player"
+    },
+    {
+     "type": "li",
+     "text": "Good knowledge or working experience in Agile projects"
+    },
+    {
+     "type": "li",
+     "text": "Work experience in designing modules, estimation, and task management both for self and team"
+    },
+    {
+     "type": "li",
+     "text": "Strong troubleshooting skills to resolve technical skills."
+    },
+    {
+     "type": "li",
+     "text": "Strong web development skills, including - .NET Platform(4.8), .Net Core, ASP.NETMVC (4.0 / 5.0), Angular, HTML, HTML 5, and CSS."
+    },
+    {
+     "type": "li",
+     "text": "Strong development language skills - C#, .NET framework concepts. Implementation and OOPs concepts are a must."
+    },
+    {
+     "type": "li",
+     "text": "Very Strong SQL Server skills (includes working with DML, DDL, and Stored procedures)"
+    },
+    {
+     "type": "li",
+     "text": "Strong in services development and hosting for WCF, ASP.NETWeb API."
+    },
+    {
+     "type": "li",
+     "text": "Strong in writing automated unit testing code."
+    },
+    {
+     "type": "li",
+     "text": "Strong in SSIS, SSRS."
+    },
+    {
+     "type": "li",
+     "text": "React with Redux, Typescript, Node JS, Socket IO"
+    },
+    {
+     "type": "li",
+     "text": ".NET Framework & .NET Core 3.1"
+    },
+    {
+     "type": "li",
+     "text": "Azure PaaS services – app services, APIM, Redis, App Insights, etc."
+    },
+    {
+     "type": "li",
+     "text": "Azure SQL and Cosmos (includes working with DML, DDL, and Stored procedures)"
+    },
+    {
+     "type": "li",
+     "text": "DDD with Event-based distributed architecture"
+    },
+    {
+     "type": "li",
+     "text": "Must have working experience in performance-tuning applications using C# and SQL."
+    },
+    {
+     "type": "li",
+     "text": "Must have used application blocks like logging, exception handling, etc."
+    },
+    {
+     "type": "li",
+     "text": "Have worked with 3rd-party web controls"
+    },
+    {
+     "type": "li",
+     "text": "Demonstrate ability to apply Microsoft Practices and patterns."
+    },
+    {
+     "type": "li",
+     "text": "Ability to provide debugging and troubleshooting help."
+    },
+    {
+     "type": "p",
+     "text": "Support Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Provide consultative support in designing web application solutions."
+    },
+    {
+     "type": "li",
+     "text": "Support the QA team with clarifications/ doubts."
+    },
+    {
+     "type": "li",
+     "text": "Perform delivery and deployment of the projects to different environments."
+    },
+    {
+     "type": "li",
+     "text": "Liaise with a learning group to provide input into training materials."
+    },
+    {
+     "type": "li",
+     "text": "Provide information and input to standards and guidelines and implement best practices to enable consistency across all projects."
+    },
+    {
+     "type": "li",
+     "text": "Participate in continuous improvement processes, as assigned."
+    },
+    {
+     "type": "p",
+     "text": "Please attach your latest and best resume in word doc. We have multiple locations - FL,TN and NJ. All are on-site and full-time, long-term, contract. Details of pay will be negotiated depending on experience, historical deliverables, and location."
+    }
+   ],
+   "excerpt": "We are looking for programmers with a keen eye for design for the position of front end developer. Front end developers are responsible for ensuring the alignment of web design and user experience req"
+  },
+  {
+   "slug": "front-end-developer-with-react-redux-net-platform-2",
+   "title": "Front End Developer with React/Redux/.Net Platform",
+   "date": "2026-06-21",
+   "jobType": "",
+   "location": "",
+   "experience": "",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Front end developers are responsible for ensuring the alignment of web design and user experience requirements, optimizing web pages for maximum efficiency, and maintaining brand consistency across all web pages, among other duties. Front end developers are required to work in teams alongside back end developers, graphic designers, and user experience designers to ensure all elements of web creation are consistent. This requires excellent communication and interpersonal skills."
+    },
+    {
+     "type": "p",
+     "text": "General Front End Developer Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Determining the structure and design of web pages."
+    },
+    {
+     "type": "li",
+     "text": "Ensuring user experience determines design choices."
+    },
+    {
+     "type": "li",
+     "text": "Developing features to enhance the user experience."
+    },
+    {
+     "type": "li",
+     "text": "Striking a balance between functional and aesthetic design."
+    },
+    {
+     "type": "li",
+     "text": "Ensuring web design is optimized for smartphones."
+    },
+    {
+     "type": "li",
+     "text": "Building reusable code for future use."
+    },
+    {
+     "type": "li",
+     "text": "Optimizing web pages for maximum speed and scalability."
+    },
+    {
+     "type": "li",
+     "text": "Utilizing a variety of markup languages to write web pages."
+    },
+    {
+     "type": "li",
+     "text": "Maintaining brand consistency throughout the design."
+    },
+    {
+     "type": "p",
+     "text": "Technical Skills and Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Good analytical skills to understand the requirements and lead the team in removing technical roadblocks and also perform hands-on coding"
+    },
+    {
+     "type": "li",
+     "text": "Soft skills needed: Self-starter, proactive, approachable, solution-oriented, team player"
+    },
+    {
+     "type": "li",
+     "text": "Good knowledge or working experience in Agile projects"
+    },
+    {
+     "type": "li",
+     "text": "Work experience in designing modules, estimation, and task management both for self and team"
+    },
+    {
+     "type": "li",
+     "text": "Strong troubleshooting skills to resolve technical skills."
+    },
+    {
+     "type": "li",
+     "text": "Strong web development skills, including – .NET Platform(4.8), .Net Core, ASP.NETMVC (4.0 / 5.0), Angular, HTML, HTML 5, and CSS."
+    },
+    {
+     "type": "li",
+     "text": "Strong development language skills – C#, .NET framework concepts. Implementation and OOPs concepts are a must."
+    },
+    {
+     "type": "li",
+     "text": "Very Strong SQL Server skills (includes working with DML, DDL, and Stored procedures)"
+    },
+    {
+     "type": "li",
+     "text": "Strong in services development and hosting for WCF, ASP.NETWeb API."
+    },
+    {
+     "type": "li",
+     "text": "Strong in writing automated unit testing code."
+    },
+    {
+     "type": "li",
+     "text": "Strong in SSIS, SSRS."
+    },
+    {
+     "type": "li",
+     "text": "React with Redux, Typescript, Node JS, Socket IO"
+    },
+    {
+     "type": "li",
+     "text": ".NET Framework & .NET Core 3.1"
+    },
+    {
+     "type": "li",
+     "text": "Azure PaaS services – app services, APIM, Redis, App Insights, etc."
+    },
+    {
+     "type": "li",
+     "text": "Azure SQL and Cosmos (includes working with DML, DDL, and Stored procedures)"
+    },
+    {
+     "type": "li",
+     "text": "DDD with Event-based distributed architecture"
+    },
+    {
+     "type": "li",
+     "text": "Must have working experience in performance-tuning applications using C# and SQL."
+    },
+    {
+     "type": "li",
+     "text": "Must have used application blocks like logging, exception handling, etc."
+    },
+    {
+     "type": "li",
+     "text": "Have worked with 3rd-party web controls"
+    },
+    {
+     "type": "li",
+     "text": "Demonstrate ability to apply Microsoft Practices and patterns."
+    },
+    {
+     "type": "li",
+     "text": "Ability to provide debugging and troubleshooting help."
+    },
+    {
+     "type": "p",
+     "text": "Support Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Provide consultative support in designing web application solutions."
+    },
+    {
+     "type": "li",
+     "text": "Support the QA team with clarifications/ doubts."
+    },
+    {
+     "type": "li",
+     "text": "Perform delivery and deployment of the projects to different environments."
+    },
+    {
+     "type": "li",
+     "text": "Liaise with a learning group to provide input into training materials."
+    },
+    {
+     "type": "li",
+     "text": "Provide information and input to standards and guidelines and implement best practices to enable consistency across all projects."
+    },
+    {
+     "type": "li",
+     "text": "Participate in continuous improvement processes, as assigned."
+    },
+    {
+     "type": "p",
+     "text": "Please attach your latest and best resume in word doc. We have multiple locations – FL,TN and NJ. All are on-site and full-time, long-term, contract. Details of pay will be negotiated depending on experience, historical deliverables, and location."
+    }
+   ],
+   "excerpt": "Front end developers are responsible for ensuring the alignment of web design and user experience requirements, optimizing web pages for maximum efficiency, and maintaining brand consistency across al"
+  },
+  {
+   "slug": "embedded-engineer",
+   "title": "Embedded Engineer",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Contract",
+   "location": "San Jose, CA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Technical Skills required:"
+    },
+    {
+     "type": "li",
+     "text": "Experience with C in an embedded environment"
+    },
+    {
+     "type": "li",
+     "text": "Experience implementing sophisticated embedded software in a resource limited RTOS based system."
+    },
+    {
+     "type": "li",
+     "text": "Has delivered embedded software for at least one product effectively launched into mass production."
+    },
+    {
+     "type": "li",
+     "text": "Experience with common protocols such as I2C, I2S or SPI"
+    },
+    {
+     "type": "li",
+     "text": "Experience bringing up and debugging hardware using logic analyzers, oscilloscopes, etc."
+    },
+    {
+     "type": "li",
+     "text": "Experience with Bluetooth and BLE is preferable."
+    },
+    {
+     "type": "li",
+     "text": "Experience with Audio codec, and streaming over Wi-Fi/Bluetooth"
+    },
+    {
+     "type": "li",
+     "text": "Experience with BLE Audio implementation and integration"
+    },
+    {
+     "type": "li",
+     "text": "Strong troubleshooting and root cause analysis skills"
+    },
+    {
+     "type": "li",
+     "text": "Consistent track record to work on teams. A strong desire to learn from and help others"
+    },
+    {
+     "type": "li",
+     "text": "Strong spoken and written communication skills"
+    },
+    {
+     "type": "li",
+     "text": "Desire to become a technical lead for a team. Experience directing a team of 3 or more geographically"
+    },
+    {
+     "type": "li",
+     "text": "distributed engineers is preferable."
+    },
+    {
+     "type": "p",
+     "text": "Candidate Roles and Responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Design, implement and deploy embedded software for new products that include Bluetooth, Active Noise Reduction, batteries, sensors, LEDs, & more"
+    },
+    {
+     "type": "li",
+     "text": "Design modular software that is maintainable, scalable, and reusable across product line"
+    },
+    {
+     "type": "li",
+     "text": "Analyze sophisticated technical problems and propose/implement comprehensive solutions."
+    },
+    {
+     "type": "li",
+     "text": "Contribute to all phases of the product software lifecycle, including requirements analysis, design, HW bring-"
+    },
+    {
+     "type": "li",
+     "text": "up, implementation, automated test, release, support, and documentation."
+    },
+    {
+     "type": "li",
+     "text": "Enhance processes & tools to improve quality and increase efficiency by focusing on continuous improvement"
+    },
+    {
+     "type": "p",
+     "text": "Education:"
+    },
+    {
+     "type": "li",
+     "text": "Bachelor’s / Masters in Electronics/Computer Engineering"
+    },
+    {
+     "type": "p",
+     "text": "Experience Level"
+    },
+    {
+     "type": "p",
+     "text": "8 years +"
+    }
+   ],
+   "excerpt": ""
+  },
+  {
+   "slug": "firmware-test-engineer",
+   "title": "Firmware Test Engineer",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Contract",
+   "location": "Sunnyvale, CA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Roles and Responsibilities"
+    },
+    {
+     "type": "p",
+     "text": "Work as an individual contributor as part of customer’s extended team."
+    },
+    {
+     "type": "p",
+     "text": "Working experience in WiFi covering 802.11 ax/ac/ay/ad, Bluetooth(BTC/BLE) covering different profiles (A2DP/HFP/AVRCP/GATT/L2CAPCOC/ etc)"
+    },
+    {
+     "type": "li",
+     "text": "Experience in connectivity technology validation in protocol and performance characterization (RvR, RvOvR)"
+    },
+    {
+     "type": "li",
+     "text": "Experience in bring up and usage of connectivity test equipment like Octobox, Veriwave, Vertex etc"
+    },
+    {
+     "type": "li",
+     "text": "Experience with WiFi, BT packet sniffers like - iPerf, Wireshark, tcpdump, Btool, Ellisys etc"
+    },
+    {
+     "type": "li",
+     "text": "Experience in traffic genrators tools like - iGen, Ixia Chariot, iPerf, etc."
+    },
+    {
+     "type": "li",
+     "text": "Shall be able to capture, analyze / review sniffer logs, comment on problem area"
+    },
+    {
+     "type": "li",
+     "text": "Define test plan, write up test plan, test cases."
+    },
+    {
+     "type": "li",
+     "text": "Experience in application, framework, network protocol (WiFi, BLE esp.) stack, driver/FW code."
+    },
+    {
+     "type": "p",
+     "text": "Key performance measurements"
+    },
+    {
+     "type": "li",
+     "text": "Core hands-on development with understanding at Wifi chip level interface to processor."
+    },
+    {
+     "type": "li",
+     "text": "Should be able to work at Wifi driver layer in linux kernel."
+    },
+    {
+     "type": "p",
+     "text": "Education:"
+    },
+    {
+     "type": "p",
+     "text": "Bachelor’s Degree in Engineering"
+    },
+    {
+     "type": "p",
+     "text": "Experience level: 4+ Years"
+    }
+   ],
+   "excerpt": "Work as an individual contributor as part of customer’s extended team."
+  },
+  {
+   "slug": "firmware-engineer-wifi-ble-developer",
+   "title": "Firmware Engineer (Wifi-BLE Developer)",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Contract",
+   "location": "Sunnyvale, CA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Roles and Responsibilities"
+    },
+    {
+     "type": "li",
+     "text": "Work as an individual contributor as part of customer’s extended team."
+    },
+    {
+     "type": "li",
+     "text": "Working experience in WiFi covering 802.11 ax/ac/ay/ad, Bluetooth(BTC/BLE) covering different profiles"
+    },
+    {
+     "type": "li",
+     "text": "(A2DP/HFP/AVRCP/GATT/L2CAPCOC/ etc)"
+    },
+    {
+     "type": "li",
+     "text": "Experience in connectivity technology validation in protocol and performance characterization (RvR, RvOvR)"
+    },
+    {
+     "type": "li",
+     "text": "Experience in bring up and usage of connectivity test equipment like Octobox, Veriwave, Vertex etc"
+    },
+    {
+     "type": "li",
+     "text": "Experience with WiFi, BT packet sniffers like - iPerf, Wireshark, tcpdump, Btool, Ellisys etc"
+    },
+    {
+     "type": "li",
+     "text": "Experience in traffic genrators tools like - iGen, Ixia Chariot, iPerf, etc."
+    },
+    {
+     "type": "li",
+     "text": "Shall be able to capture, analyze / review sniffer logs, comment on problem area"
+    },
+    {
+     "type": "li",
+     "text": "Define test plan, write up test plan, test cases."
+    },
+    {
+     "type": "li",
+     "text": "Experience in application, framework, network protocol (WiFi, BLE esp.) stack, driver/FW code."
+    },
+    {
+     "type": "p",
+     "text": "Key performance measurements"
+    },
+    {
+     "type": "li",
+     "text": "Core hands-on development with understanding at Wifi chip level interface to processor."
+    },
+    {
+     "type": "li",
+     "text": "Should be able to work at Wifi driver layer in linux kernel."
+    },
+    {
+     "type": "p",
+     "text": "Education:"
+    },
+    {
+     "type": "li",
+     "text": "Bachelor’s Degree in Engineering"
+    }
+   ],
+   "excerpt": ""
+  },
+  {
+   "slug": "formal-verification-engineer",
+   "title": "Formal Verification Engineer",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Contract",
+   "location": "Sunnyvale, CA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "li",
+     "text": "Knowledge of Formal verification applications including Datapath, sequential equivalence, Xprop, Clock Gating, connectivity etc"
+    },
+    {
+     "type": "li",
+     "text": "5+ years of experience in Formal Verification"
+    },
+    {
+     "type": "li",
+     "text": "Proven understanding of formal verification methodologies, complexity reduction techniques and abstraction techniques"
+    },
+    {
+     "type": "li",
+     "text": "Proven analytical skills to craft novel and creative solutions to tackle industry-level complex designs •Proven communication skills to ensure effective collaboration with cross functional teams"
+    },
+    {
+     "type": "li",
+     "text": "Fluency in hardware description languages, such as SystemVerilog and SVA"
+    },
+    {
+     "type": "li",
+     "text": "Proficiency in scripting languages such as Python, Perl, or Tcl"
+    },
+    {
+     "type": "li",
+     "text": "Experience with JasperGold or VC-Formal"
+    },
+    {
+     "type": "p",
+     "text": "Education: Bachelor's degree in Computer Science, Computer Engineering, relevant technical field, or equivalent practical experience"
+    },
+    {
+     "type": "p",
+     "text": "Experience level: 8+ Years"
+    }
+   ],
+   "excerpt": "Education: Bachelor's degree in Computer Science, Computer Engineering, relevant technical field, or equivalent practical experience"
+  },
+  {
+   "slug": "senior-test-automation-engineer",
+   "title": "Senior Test Automation Engineer",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Contract",
+   "location": "Sunnyvale, CA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Key Skills"
+    },
+    {
+     "type": "li",
+     "text": "Python"
+    },
+    {
+     "type": "li",
+     "text": "Device Testing"
+    },
+    {
+     "type": "li",
+     "text": "Javascript"
+    },
+    {
+     "type": "li",
+     "text": "Typescript"
+    },
+    {
+     "type": "li",
+     "text": "SQL/NOSQL DatabasesGit"
+    },
+    {
+     "type": "li",
+     "text": "CI/CD"
+    },
+    {
+     "type": "p",
+     "text": "Candidate Roles and Responsibilities"
+    },
+    {
+     "type": "li",
+     "text": "Develop, test, and maintain scalable, reusable code"
+    },
+    {
+     "type": "li",
+     "text": "Identify and troubleshoot performance and scalability issues"
+    },
+    {
+     "type": "li",
+     "text": "Documents software designs and user interface."
+    },
+    {
+     "type": "li",
+     "text": "Participate in design and code review Requirements: -"
+    },
+    {
+     "type": "li",
+     "text": "Experience in designing and developing automated tests and frameworks."
+    },
+    {
+     "type": "li",
+     "text": "Strong proficiency with JavaScript, TypeScript, and Python - Experience in SQL/NoSQL Databases"
+    },
+    {
+     "type": "li",
+     "text": "Experience with change management processes e.g., Git, CI/CD pipelines"
+    },
+    {
+     "type": "li",
+     "text": "Excellent problem-solving skills and attention to detail"
+    },
+    {
+     "type": "p",
+     "text": "Education:"
+    },
+    {
+     "type": "li",
+     "text": "Bachelor’s / Masters in Electronics/Computer Engineering"
+    },
+    {
+     "type": "p",
+     "text": "Experience level: 5+ years"
+    }
+   ],
+   "excerpt": ""
+  },
+  {
+   "slug": "design-verification-engineer",
+   "title": "Design Verification Engineer",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Contract",
+   "location": "Sunnyvale, CA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Technical Experience:"
+    },
+    {
+     "type": "li",
+     "text": "8+ years of ASIC verification experience with"
+    },
+    {
+     "type": "li",
+     "text": "Experience in System Verilog testbench development and UVM methodology is a must"
+    },
+    {
+     "type": "li",
+     "text": "Must have hands-on experience with at least 2 SoC/Sub-System/IP verification projects, along with SV-UVM"
+    },
+    {
+     "type": "li",
+     "text": "based testbench development for at least 3 year"
+    },
+    {
+     "type": "li",
+     "text": "Hands-on experience on CPU(s) based SoC verification and writing/maintaining C-SV tests"
+    },
+    {
+     "type": "li",
+     "text": "Hands-on experience with UVM/OVM and System Verilog through development of test bench components,"
+    },
+    {
+     "type": "li",
+     "text": "generating directed and random stimulus, and coding cover points and assertions"
+    },
+    {
+     "type": "li",
+     "text": "Experience in developing test and coverage plan, Verification environment and validation plan"
+    },
+    {
+     "type": "li",
+     "text": "Experience in debugging design and driving coverage closure"
+    },
+    {
+     "type": "li",
+     "text": "Experience in verification of AMBA protocols and one of the protocols like PCIe/HBM/DDR"
+    },
+    {
+     "type": "li",
+     "text": "Knowledge of and basic working experience on C/C++ and Python based script development/maintenance"
+    },
+    {
+     "type": "li",
+     "text": "Experience in Gate Level Simulation, Pre/Post Silicon Validation support"
+    },
+    {
+     "type": "p",
+     "text": "Leadership/Management Experience:"
+    },
+    {
+     "type": "li",
+     "text": "Experience in leading team of 5-10 engineers for at least 2 years"
+    },
+    {
+     "type": "li",
+     "text": "Experience in scope estimation, schedule definition, work closely with team for tracking"
+    },
+    {
+     "type": "li",
+     "text": "Experience in working with customer and team leads for measuring schedule/quality matrices"
+    },
+    {
+     "type": "li",
+     "text": "Excellent communication skills and demonstrate the desire to take on diverse challenges"
+    },
+    {
+     "type": "p",
+     "text": "In this role, you will:"
+    },
+    {
+     "type": "li",
+     "text": "Be part of a team working on verification of complex IPs and sub-systems that are part of modern SoCs"
+    },
+    {
+     "type": "li",
+     "text": "Act as an effective communication bridge between Client Leads and India Offshore Team. Represent Offshore"
+    },
+    {
+     "type": "li",
+     "text": "Team effectively w.r.t status and issue communication."
+    },
+    {
+     "type": "li",
+     "text": "Work with Team lead to review schedule and quality of deliverable from team and ensure KPIs of the program"
+    },
+    {
+     "type": "li",
+     "text": "are met."
+    },
+    {
+     "type": "li",
+     "text": "Work on individual assignments as defined by customer"
+    },
+    {
+     "type": "p",
+     "text": "Education:"
+    },
+    {
+     "type": "li",
+     "text": "Minimum BS (EE or CS) required"
+    },
+    {
+     "type": "p",
+     "text": "Experience level: 8+ Years"
+    }
+   ],
+   "excerpt": ""
+  },
+  {
+   "slug": "design-verification-engineer-2",
+   "title": "Design Verification Engineer",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Contract",
+   "location": "Mountain View,CA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Technical Experience:"
+    },
+    {
+     "type": "li",
+     "text": "8+ years of ASIC verification experience with"
+    },
+    {
+     "type": "li",
+     "text": "Experience in System Verilog testbench development and UVM methodology is a must"
+    },
+    {
+     "type": "li",
+     "text": "Must have hands-on experience with at least 2 SoC/Sub-System/IP verification projects, along with SV-UVM"
+    },
+    {
+     "type": "li",
+     "text": "based testbench development for at least 3 year"
+    },
+    {
+     "type": "li",
+     "text": "Hands-on experience on CPU(s) based SoC verification and writing/maintaining C-SV tests"
+    },
+    {
+     "type": "li",
+     "text": "Hands-on experience with UVM/OVM and System Verilog through development of test bench components,"
+    },
+    {
+     "type": "li",
+     "text": "generating directed and random stimulus, and coding cover points and assertions"
+    },
+    {
+     "type": "li",
+     "text": "Experience in developing test and coverage plan, Verification environment and validation plan"
+    },
+    {
+     "type": "li",
+     "text": "Experience in debugging design and driving coverage closure"
+    },
+    {
+     "type": "li",
+     "text": "Experience in verification of AMBA protocols and one of the protocols like PCIe/HBM/DDR"
+    },
+    {
+     "type": "li",
+     "text": "Knowledge of and basic working experience on C/C++ and Python based script development/maintenance"
+    },
+    {
+     "type": "li",
+     "text": "Experience in Gate Level Simulation, Pre/Post Silicon Validation support"
+    },
+    {
+     "type": "p",
+     "text": "Leadership/Management Experience:"
+    },
+    {
+     "type": "li",
+     "text": "Experience in leading team of 5-10 engineers for at least 2 years"
+    },
+    {
+     "type": "li",
+     "text": "Experience in scope estimation, schedule definition, work closely with team for tracking"
+    },
+    {
+     "type": "li",
+     "text": "Experience in working with customer and team leads for measuring schedule/quality matrices"
+    },
+    {
+     "type": "li",
+     "text": "Excellent communication skills and demonstrate the desire to take on diverse challenges"
+    },
+    {
+     "type": "p",
+     "text": "In this role, you will:"
+    },
+    {
+     "type": "li",
+     "text": "Be part of a team working on verification of complex IPs and sub-systems that are part of modern SoCs"
+    },
+    {
+     "type": "li",
+     "text": "Act as an effective communication bridge between Client Leads and India Offshore Team. Represent Offshore"
+    },
+    {
+     "type": "li",
+     "text": "Team effectively w.r.t status and issue communication."
+    },
+    {
+     "type": "li",
+     "text": "Work with Team lead to review schedule and quality of deliverable from team and ensure KPIs of the program"
+    },
+    {
+     "type": "li",
+     "text": "are met."
+    },
+    {
+     "type": "li",
+     "text": "Work on individual assignments as defined by customer"
+    },
+    {
+     "type": "p",
+     "text": "Education:"
+    },
+    {
+     "type": "li",
+     "text": "Minimum BS (EE or CS) required"
+    },
+    {
+     "type": "p",
+     "text": "Experience level: 8+ Years"
+    }
+   ],
+   "excerpt": ""
+  },
+  {
+   "slug": "technical-project-manager",
+   "title": "Technical Project Manager",
+   "date": "2023-06-26",
+   "jobType": "Full-time, Contract",
+   "location": "Peachtree City, GA",
+   "experience": "Mid-Senior level",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Technical Experience:"
+    },
+    {
+     "type": "li",
+     "text": "Managing highly skilled technical team spread across globe."
+    },
+    {
+     "type": "li",
+     "text": "Taking responsibility for ASPICE process oriented project deliveries."
+    },
+    {
+     "type": "li",
+     "text": "Interacting effectively with all levels of internal and external personnel; building trust, gaining consensus, and resolving conflict"
+    },
+    {
+     "type": "li",
+     "text": "Enabling high individual and team performance"
+    },
+    {
+     "type": "li",
+     "text": "Proven experience in C and embedded SW development for minimum 8 years."
+    },
+    {
+     "type": "li",
+     "text": "Proven experience in Automotive SW development for minimum 5 years."
+    },
+    {
+     "type": "li",
+     "text": "Proven experience in ASPICE compliant projects. Good understanding of all process areas."
+    },
+    {
+     "type": "li",
+     "text": "Experience in SW project management activities for automotive POC, production programs compliant to ASPICE"
+    },
+    {
+     "type": "li",
+     "text": "Good communication skills (written and verbal)"
+    },
+    {
+     "type": "li",
+     "text": "Technical documentation"
+    },
+    {
+     "type": "li",
+     "text": "Experienced in managing, planning, and executing at least two automotive projects."
+    },
+    {
+     "type": "li",
+     "text": "Good experience in managing diversified teams."
+    },
+    {
+     "type": "li",
+     "text": "Strong knowledge of Linux Kernel, sub systems and device drivers"
+    },
+    {
+     "type": "p",
+     "text": "Experience with Linux File systems"
+    },
+    {
+     "type": "li",
+     "text": "Good Experience with QNX, Linux based software development"
+    },
+    {
+     "type": "li",
+     "text": "Good experience in Adaptive AUTOSAR based software development."
+    },
+    {
+     "type": "li",
+     "text": "Development experience with Qualcomm, i.MX7D Linux platform preferred."
+    },
+    {
+     "type": "li",
+     "text": "Development experience with CAN, I2C, SPI, RS232, RS485, USB device drivers"
+    },
+    {
+     "type": "li",
+     "text": "Experience in device driver development, integration and BSP porting"
+    },
+    {
+     "type": "li",
+     "text": "Experience with u-boot/boot loaders"
+    },
+    {
+     "type": "li",
+     "text": "Experience with shell/Bash scripting"
+    },
+    {
+     "type": "li",
+     "text": "Familiar with Secure boot and cyber security concepts"
+    },
+    {
+     "type": "li",
+     "text": "Hands-on programming experience with the Linux kernel internals, device drivers for multi-core SoCs, Linux"
+    },
+    {
+     "type": "li",
+     "text": "Hands-on programming and debugging experience with board bring-up."
+    },
+    {
+     "type": "li",
+     "text": "Excellent problem-solving and debugging skills and good English communications skills, both verbal and writing"
+    },
+    {
+     "type": "li",
+     "text": "Familiar with Agile/Scrum processes"
+    },
+    {
+     "type": "p",
+     "text": "Education:"
+    },
+    {
+     "type": "li",
+     "text": "Bachelor’s / Masters in Electronics/Computer Engineering"
+    }
+   ],
+   "excerpt": ""
+  },
+  {
+   "slug": "virtual-call-center-agent-remote",
+   "title": "Virtual Call Center Agent (Remote)",
+   "date": "2026-06-21",
+   "jobType": "Full-time, Part-time, Contract, Other",
+   "location": "USA",
+   "experience": "Entry level, Mid-Senior level, Executive",
+   "company": "",
+   "body": [
+    {
+     "type": "p",
+     "text": "Responsibilities"
+    },
+    {
+     "type": "li",
+     "text": "Virtual Call Center Representatives complete customer service tasks that ensure customers have the information and assistance they need and maintain the companys positive reputation"
+    },
+    {
+     "type": "li",
+     "text": "Take customer calls and provide accurate, satisfactory answers to their queries and concerns"
+    },
+    {
+     "type": "li",
+     "text": "De-escalate situations involving dissatisfied customers, offering patient assistance and support"
+    },
+    {
+     "type": "li",
+     "text": "Call clients and customers to inform them about the companys new products, services and policies"
+    },
+    {
+     "type": "li",
+     "text": "Guide callers through troubleshooting, navigating the company site or using the products or services"
+    },
+    {
+     "type": "li",
+     "text": "Review customer or client accounts, providing updates and information about billing, shipping, warranties and other account items"
+    },
+    {
+     "type": "li",
+     "text": "Collaborate with other call center professionals to improve customer service"
+    },
+    {
+     "type": "li",
+     "text": "Help to train new employees and inform them about the companys customer management policies"
+    },
+    {
+     "type": "p",
+     "text": "Virtual Call Center Representatives complete customer service tasks that ensure customers have the information and assistance they need and maintain the companys positive reputation. They often have the following responsibilities:"
+    },
+    {
+     "type": "li",
+     "text": "Take customer calls and provide accurate, satisfactory answers to their queries and concerns"
+    },
+    {
+     "type": "li",
+     "text": "De-escalate situations involving dissatisfied customers, offering patient assistance and support"
+    },
+    {
+     "type": "li",
+     "text": "Call clients and customers to inform them about the company's new products, services and policies"
+    },
+    {
+     "type": "li",
+     "text": "Guide callers through troubleshooting, navigating the company site or using the products or services"
+    },
+    {
+     "type": "li",
+     "text": "Review customer or client accounts, providing updates and information about billing, shipping, warranties and other account items"
+    },
+    {
+     "type": "li",
+     "text": "Collaborate with other call center professionals to improve customer service"
+    },
+    {
+     "type": "li",
+     "text": "Help to train new employees and inform them about the company's customer management policies"
+    },
+    {
+     "type": "p",
+     "text": "Only Candidate from US will be shortlisted. We operate in all 50 states."
+    }
+   ],
+   "excerpt": "Virtual Call Center Representatives complete customer service tasks that ensure customers have the information and assistance they need and maintain the companys positive reputation. They often have t"
+  }
+ ],
+ "pages": {
+  "contact-us": {
+   "title": "Contact Us",
+   "body": []
+  },
+  "about-us": {
+   "title": "About Us",
+   "body": [
+    {
+     "type": "heading",
+     "text": "Well-Baked Strategies to Reach Your Staffing Goals."
+    },
+    {
+     "type": "p",
+     "text": "Speiron specializes in technology staffing. We provide both temporary and long-term staffing options. While Oracle and SalesForce are our primary areas of expertise, we also assist all sizes of clients in finding top talent in other specialized fields such as application development, data management, UI/UX, project management, middleware, network infrastructure, cyber security, DevOps, mobility, machine learning, and artificial intelligence."
+    },
+    {
+     "type": "heading",
+     "text": "Engineering innovative solutions to real problems."
+    },
+    {
+     "type": "heading",
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "p",
+     "text": "Are you prepared to act? Want to increase the range of your skills? You've arrived at the proper place. We wish to give you the necessary tools to get you to your better future. Let's get a move on."
+    },
+    {
+     "type": "p",
+     "text": "Real-life results"
+    },
+    {
+     "type": "heading",
+     "text": "We Generate Results for Our Customers"
+    },
+    {
+     "type": "heading",
+     "text": "We generate results for our customers"
+    },
+    {
+     "type": "p",
+     "text": "\"I've known and worked with Satish for over 2 years. He's very bright and stays current with many IT sectors. This combined with his vast experience and deep industry connections in computer systems and software makes him a great choice as a partner for almost any digital project.\""
+    },
+    {
+     "type": "p",
+     "text": "Allan Todd"
+    },
+    {
+     "type": "p",
+     "text": "\"They were knowledgeable, skilled, and personable in our discussion of our plans for a website audit and redesign. I hope to work with him again in the future and would highly recommend his services.\""
+    },
+    {
+     "type": "p",
+     "text": "Clio Soiffer"
+    },
+    {
+     "type": "p",
+     "text": "\"I highly recommend working with this company! It has been a great experience to learn about all the services they offer. They provide great value of service with a friendly and professional staff.\""
+    },
+    {
+     "type": "p",
+     "text": "Sanji Setty"
+    },
+    {
+     "type": "p",
+     "text": "\"They are legit - I've loved working with them on a number of projects (mostly startup related) and they know their stuff.\""
+    },
+    {
+     "type": "p",
+     "text": "Mike Kilcoyne"
+    },
+    {
+     "type": "p",
+     "text": "\"I used their salesforce consulting expertise. Their background and knowledge is useful to move any company forward.\""
+    },
+    {
+     "type": "p",
+     "text": "Nicole Bernal"
+    },
+    {
+     "type": "p",
+     "text": "\"e-commerce is not easy, they made my whole life easier than easy.\""
+    },
+    {
+     "type": "p",
+     "text": "Serenity Goggins"
+    },
+    {
+     "type": "p",
+     "text": "\"Great company to meet all your technology consulting needs. Nice people to work with.\""
+    },
+    {
+     "type": "p",
+     "text": "Isa Barsallo"
+    }
+   ]
+  },
+  "digital-transformation": {
+   "title": "Digital Transformation",
+   "body": [
+    {
+     "type": "heading",
+     "text": "A trusted partner for all markets"
+    },
+    {
+     "type": "p",
+     "text": "Speiron has developed into a dependable partner in digital transformation over the past 20 years. Every action we have taken has been focused on offering cross-border capabilities, client-centered solutions, and flexible strategies that is precisely sized for the size and requirements of the firm, whatever the size might be."
+    },
+    {
+     "type": "heading",
+     "text": "Why is a digital transformation assessment essential in 2023?"
+    },
+    {
+     "type": "p",
+     "text": "You can identify your strengths and weaknesses with the help of a digital maturity evaluation. Your organization's digital maturity or score will determine how well it performs in terms of revenue growth and profit margins."
+    }
+   ]
+  },
+  "services": {
+   "title": "Services",
+   "body": [
+    {
+     "type": "heading",
+     "text": "A trust worthy partner makes the journey sweeter!"
+    },
+    {
+     "type": "p",
+     "text": "Speiron specializes in technology staffing. We provide both temporary and long-term staffing options. While Oracle and SalesForce are our primary areas of expertise, we also assist all sizes of clients in finding top talent in other specialized fields such as application development, data management, UI/UX, project management, middleware, network infrastructure, cyber security, DevOps, mobility, machine learning, and artificial intelligence."
+    },
+    {
+     "type": "heading",
+     "text": "Digital Transformation"
+    },
+    {
+     "type": "p",
+     "text": "Our digital transformation services walks you to digital maturity with confidence and efficiency."
+    },
+    {
+     "type": "heading",
+     "text": "Staffing and Talent"
+    },
+    {
+     "type": "p",
+     "text": "Specializing in technology staffing, we offer temporary, hybrid and permanent staffing solutions."
+    },
+    {
+     "type": "heading",
+     "text": "Managed Services"
+    },
+    {
+     "type": "p",
+     "text": "Our agile and reasonably proces services support and optimize your technology environment."
+    },
+    {
+     "type": "heading",
+     "text": "Software Development"
+    },
+    {
+     "type": "p",
+     "text": "We are a full lifecycle management firm with high proficiency in software design and development."
+    },
+    {
+     "type": "heading",
+     "text": "Management Consulting"
+    },
+    {
+     "type": "p",
+     "text": "We create a stable and scalable applications infrastructure that is the backbone of every organization."
+    },
+    {
+     "type": "heading",
+     "text": "Enterprise Solutions"
+    },
+    {
+     "type": "p",
+     "text": "We create stable and scalable applications infrastructure that is the backbone of every organization."
+    },
+    {
+     "type": "p",
+     "text": "Duis sagittis ipsum praesent"
+    },
+    {
+     "type": "p",
+     "text": "Speak To Our Experts. Request A Quote"
+    },
+    {
+     "type": "heading",
+     "text": "Achieve Your Goals with Strategy"
+    },
+    {
+     "type": "p",
+     "text": "We love and embrace technology. Be it embracing technology for our business or to help our customers fill resource gaps, we just love technology."
+    }
+   ]
+  },
+  "staffing-and-talent": {
+   "title": "Staffing and Talent",
+   "body": [
+    {
+     "type": "heading",
+     "text": "An unwavering commitment to excellence."
+    },
+    {
+     "type": "p",
+     "text": "Speiron's mastery of staffing and resourcing core competencies, including expert staff, extensive resources, personalized solutions, relationship-building, and adaptability , positions it as the best choice for you, our clients. With our exceptional service and unwavering commitment to excellence, we are poised to drive success for both clients and candidates in the dynamic world of staffing. Through a combination of expertise, innovative strategies, and exceptional service, our company has positioned itself as a leader in the industry."
+    },
+    {
+     "type": "heading",
+     "text": "Our clients deserve the best – and that’s what we deliver!"
+    },
+    {
+     "type": "heading",
+     "text": "Information Technology"
+    },
+    {
+     "type": "p",
+     "text": "We are a boutique provider of IT resources on many models - off shoring, on shoring and augmentation. Just ask and we can roll out the many ways we can partner."
+    },
+    {
+     "type": "heading",
+     "text": "Engineering"
+    },
+    {
+     "type": "p",
+     "text": "Since we are engineers and technologists ourselves, we understand other engineers just like us the best. We can get your projects done."
+    },
+    {
+     "type": "heading",
+     "text": "Professionals"
+    },
+    {
+     "type": "p",
+     "text": "Non-IT resourcing across multiple domains is our speciality. The challenges are unique but good people make it worth running your business and get results."
+    },
+    {
+     "type": "heading",
+     "text": "Every partnership is a manifestation of our unwavering dedication."
+    },
+    {
+     "type": "p",
+     "text": "We will create a gratifying, long-lasting collaboration with your business based on exceptional delivery and unwavering support, regardless of whether you are a Fortune 500 corporation or a bustling tech start-up. We might be insane, but we adore it."
+    },
+    {
+     "type": "heading",
+     "text": "Telecom"
+    },
+    {
+     "type": "p",
+     "text": "Telecom carriers, device and equipment manufacturers have been great partners in the past and for the foreseeable future, in this every changing mobile phone industry."
+    },
+    {
+     "type": "heading",
+     "text": "Technology"
+    },
+    {
+     "type": "p",
+     "text": "We help publicly traded technology companies involved in social media, gaming, media, networking and open source companies to find tech talent."
+    },
+    {
+     "type": "heading",
+     "text": "Financial Services"
+    },
+    {
+     "type": "p",
+     "text": "We provide services to significant banking and financial institutions in the retail, investment, federal, and corporate banking sectors."
+    },
+    {
+     "type": "heading",
+     "text": "Healthcare"
+    },
+    {
+     "type": "p",
+     "text": "Healthcare will always be a staple in our lives. We need the best treatment and they need the best people to provide it, in patient care, monitoring, diagnosis and treatment."
+    },
+    {
+     "type": "heading",
+     "text": "Logistics"
+    },
+    {
+     "type": "p",
+     "text": "Our staffing solutions optimize supply chain operations, ensuring skilled professionals are placed to streamline logistics processes effectively."
+    },
+    {
+     "type": "heading",
+     "text": "Hospitality"
+    },
+    {
+     "type": "p",
+     "text": "We provide talented and experienced staff who deliver exceptional service, elevating the guest experience within the hospitality industry."
+    },
+    {
+     "type": "heading",
+     "text": "Sports"
+    },
+    {
+     "type": "p",
+     "text": "Our team supplies skilled individuals with a passion for sports, contributing to the success of sports organizations and events."
+    },
+    {
+     "type": "heading",
+     "text": "Education"
+    },
+    {
+     "type": "p",
+     "text": "We connect educational institutions with qualified professionals, ensuring quality education and fostering growth in the academic sector."
+    }
+   ]
+  },
+  "managed-services": {
+   "title": "Managed Services",
+   "body": [
+    {
+     "type": "heading",
+     "text": "We build and operationalize exact solutions"
+    },
+    {
+     "type": "p",
+     "text": "Modern, agile, and professional Managed Services are becoming increasingly necessary. Because businesses use new engineering and digital technologies to modernize their operations. Our technology professionals design, develop, and implement the appropriate solutions to assist you in enhancing organizational outcomes, enabling more intelligent decisions, and automating processes. By providing cross-industry technology and digital engineering skills, we empower, help, and equip our clients and partners to innovate more quickly."
+    },
+    {
+     "type": "heading",
+     "text": "Tailored support, maintenance, operations, and enhancements."
+    },
+    {
+     "type": "p",
+     "text": "We use our deep domain knowledge in managed services and leverage our global partnerships so you can focus on your core business with certainty of service levels and outcomes for your stakeholders."
+    },
+    {
+     "type": "heading",
+     "text": "Consulting"
+    },
+    {
+     "type": "p",
+     "text": "Our managed services offer expert advice and solutions to help businesses optimize operations, improve efficiency, and achieve their goals."
+    },
+    {
+     "type": "heading",
+     "text": "E-commerce"
+    },
+    {
+     "type": "p",
+     "text": "We provide comprehensive services for online businesses - inventory management, order fulfillment, and customer support, ensuring seamless operations."
+    },
+    {
+     "type": "heading",
+     "text": "Subscription"
+    },
+    {
+     "type": "p",
+     "text": "Our managed services support subscription-based businesses, handling billing, customer retention, and content delivery for a seamless subscriber experience."
+    },
+    {
+     "type": "heading",
+     "text": "Software as a Service"
+    },
+    {
+     "type": "p",
+     "text": "We cater to handling infrastructure management, software updates, and customer support, ensuring smooth operations and customer satisfaction."
+    }
+   ]
+  },
+  "management-consulting": {
+   "title": "Management Consulting",
+   "body": [
+    {
+     "type": "heading",
+     "text": "We dream visions to life with strategy and innovation."
+    },
+    {
+     "type": "p",
+     "text": "Learn how collaborating with Speiron Digital can fuel your development and propel success. We'll be at your side, giving vital insights and technological solutions to help establish stakeholder trust and long-term value, whether you're managing complex agreements, promoting innovation, or lowering risk. To promote innovation and digital transformation solutions that enable a more sustainable tomorrow, we work at the intersection of strategy, business performance, risk, and change."
+    },
+    {
+     "type": "heading",
+     "text": "Results characterized by clear strategy and high performance."
+    },
+    {
+     "type": "p",
+     "text": "We work with our clients to develop business strategy that outlines the plan of action to achieve their vision and solve business problems, supporting to innovate rapidly in this fast-paced world."
+    },
+    {
+     "type": "heading",
+     "text": "Strategy"
+    },
+    {
+     "type": "p",
+     "text": "We focus on and assist with the long-term vision of a company, to see the bigger picture, and to identify ways to increase overall profitability and competitiveness."
+    },
+    {
+     "type": "heading",
+     "text": "Operations"
+    },
+    {
+     "type": "p",
+     "text": "Consultants look at the systems that you use to reach goals and work to enhance their efficiency, evaluating behind-the-scenes structures that fulfill these goals."
+    },
+    {
+     "type": "heading",
+     "text": "Information technology"
+    },
+    {
+     "type": "p",
+     "text": "We advice on how to best use technology, involving designing custom software ensuring there are no security breaches and sensitive information is kept confidential."
+    },
+    {
+     "type": "heading",
+     "text": "Human resources"
+    },
+    {
+     "type": "p",
+     "text": "We work with clients in the recruitment and transition phases, research and implement well-being systems, handle remuneration, change management and outsourcing."
+    }
+   ]
+  },
+  "enterprise-solutions": {
+   "title": "Enterprise Solutions",
+   "body": [
+    {
+     "type": "heading",
+     "text": "Maintaining the integrity of mission-critical applications."
+    },
+    {
+     "type": "p",
+     "text": "Speiron relieves your IT team of this responsibility while streamlining, securing, and simplifying business applications throughout your company, as your strategic partner. Mission-critical application integrity maintenance is difficult and time-consuming. Our team works with you to provide the best performance and resilience, whether your apps are on-premises or in the cloud, so these applications power your business as they should every day."
+    },
+    {
+     "type": "heading",
+     "text": "Fanatical support for enterprise vendors in the hybrid IT era."
+    },
+    {
+     "type": "p",
+     "text": "As a reliable channel partner, we offer comprehensive support to ensure the smooth functioning of implemented solutions. Our proactive approach to maintenance and prompt resolution of issues contribute to the overall success of the partnership."
+    },
+    {
+     "type": "heading",
+     "text": "Salesforce"
+    },
+    {
+     "type": "p",
+     "text": "Unleash the power of customer relationships and grow your business with end-to-end Salesforce services."
+    },
+    {
+     "type": "heading",
+     "text": "Salesforce"
+    },
+    {
+     "type": "p",
+     "text": "Unleash the power of customer relationships and grow your business with end-to-end Salesforce services."
+    },
+    {
+     "type": "heading",
+     "text": "Amazon Web Services"
+    },
+    {
+     "type": "p",
+     "text": "The shift from on-premises to hybrid IT environments has been led by AWS as the premier vendor."
+    },
+    {
+     "type": "heading",
+     "text": "Amazon Web Services"
+    },
+    {
+     "type": "p",
+     "text": "The shift from on-premises to hybrid IT environments is led by AWS as the go-to cloud vendor for organizations small and large."
+    },
+    {
+     "type": "heading",
+     "text": "VMware"
+    },
+    {
+     "type": "p",
+     "text": "VMware is the virtualization giant with over two decades of experience atop the industry it helped build."
+    },
+    {
+     "type": "heading",
+     "text": "VMware"
+    },
+    {
+     "type": "p",
+     "text": "VMware is the virtualization giant with over two decades of experience atop the industry it helped build."
+    },
+    {
+     "type": "heading",
+     "text": "HPE"
+    },
+    {
+     "type": "p",
+     "text": "HPE specializes in edge-to-cloud technologies offering solutions for storage, virtualization, and deep learning."
+    },
+    {
+     "type": "heading",
+     "text": "HPE"
+    },
+    {
+     "type": "p",
+     "text": "HPE specializes in edge-to-cloud technologies offering solutions for storage, virtualization, business applications, and deep learning."
+    },
+    {
+     "type": "heading",
+     "text": "IBM"
+    },
+    {
+     "type": "p",
+     "text": "IBM Cloud’s portfolio offers IaaS, PaaS, and SaaS products for compute, storage, and machine learning."
+    },
+    {
+     "type": "heading",
+     "text": "IBM"
+    },
+    {
+     "type": "p",
+     "text": "IBM Cloud’s portfolio offers IaaS, PaaS, and SaaS products for compute, storage, and machine learning."
+    },
+    {
+     "type": "heading",
+     "text": "Cisco"
+    },
+    {
+     "type": "p",
+     "text": "The portfolio spans enterprise network equipment, cloud computing, data center, and security products."
+    },
+    {
+     "type": "heading",
+     "text": "Cisco"
+    },
+    {
+     "type": "p",
+     "text": "The portfolio spans enterprise network equipment, collaboration, cloud computing, data center, and security products."
+    },
+    {
+     "type": "heading",
+     "text": "Oracle"
+    },
+    {
+     "type": "p",
+     "text": "We offer full lifecycle management of Oracle applications—EBS, JD Edwards, PeopleSoft, OBIEE and Hyperion."
+    },
+    {
+     "type": "heading",
+     "text": "Oracle"
+    },
+    {
+     "type": "p",
+     "text": "Get complete lifecycle management of Oracle applications—EBS, JD Edwards, PeopleSoft, OBIEE and Hyperion."
+    },
+    {
+     "type": "heading",
+     "text": "Microsoft"
+    },
+    {
+     "type": "p",
+     "text": "Benefit from secure, scalable managed services from a leading Microsoft Gold Partner and Azure Expert MSP."
+    },
+    {
+     "type": "heading",
+     "text": "Microsoft"
+    },
+    {
+     "type": "p",
+     "text": "Benefit from secure, scalable managed services from a leading Microsoft Gold Partner and Azure Expert MSP."
+    },
+    {
+     "type": "heading",
+     "text": "SAP"
+    },
+    {
+     "type": "p",
+     "text": "Completely support SAP’s comprehensive features with end-to-end application and platform expertise."
+    },
+    {
+     "type": "heading",
+     "text": "SAP"
+    },
+    {
+     "type": "p",
+     "text": "Completely support SAP’s comprehensive features with end-to-end application and platform expertise."
+    }
+   ]
+  },
+  "software-engineering": {
+   "title": "Software Engineering",
+   "body": [
+    {
+     "type": "heading",
+     "text": "A compelling array of exceptional services."
+    },
+    {
+     "type": "p",
+     "text": "We hope and strive to stand out as the ultimate software engineering partner for clients offering a compelling array of qualities that set us apart in the industry. With a proven track record of excellence, innovative solutions, and unmatched expertise, our firm is primed to be the go-to choice for clients seeking exceptional software development services. By choosing us as their engineering partner, you can confidently entrust your software development projects, knowing you will receive superior solutions that drive your business forward."
+    },
+    {
+     "type": "heading",
+     "text": "Strategic IT solutions for all your business needs"
+    },
+    {
+     "type": "p",
+     "text": "We are a full lifecycle management firm with high proficiency in every stage of the software development lifecycle including analysis, design, development, testing, implementation and maintenance of applications."
+    },
+    {
+     "type": "heading",
+     "text": "Platform Engineering​​"
+    },
+    {
+     "type": "p",
+     "text": "Build and deliver custom business platforms quickly and inexpensively with our low-code development platforms, or with our well-known development methodologies."
+    },
+    {
+     "type": "heading",
+     "text": "DevOps​"
+    },
+    {
+     "type": "p",
+     "text": "End-to-end test automation, reporting, DevOps approaches, and best practices let our engineers us deliver applications and processes more quickly and efficiently."
+    },
+    {
+     "type": "heading",
+     "text": "Cloud Engineering"
+    },
+    {
+     "type": "p",
+     "text": "Our experts assist with the creation, management, and maintenance of central digital infrastructure supporting your company such as – Microsoft, Google, and AWS cloud solutions.​"
+    },
+    {
+     "type": "heading",
+     "text": "Legacy Modernization​"
+    },
+    {
+     "type": "p",
+     "text": "Break free from unscalable legacy systems with our consulting-led approach’s assistance in creating application modernization roadmaps that cause the least amount of disturbance to your organization.​​​​"
+    }
+   ]
+  },
+  "partner": {
+   "title": "Partner",
+   "body": [
+    {
+     "type": "heading",
+     "text": "You need strong partners you can rely on to help grow your business and meet evolving customer needs ."
+    },
+    {
+     "type": "p",
+     "text": "And therefore...we staff anything, we build everything - just for you."
+    },
+    {
+     "type": "heading",
+     "text": "Tough times don’t last but tough people do"
+    },
+    {
+     "type": "heading",
+     "text": "Comprehensive Services"
+    },
+    {
+     "type": "p",
+     "text": "Our extensive offerings are designed to help you manage your business and customers with ease and excellence -and execute your business vision."
+    },
+    {
+     "type": "heading",
+     "text": "Expert Solutions"
+    },
+    {
+     "type": "p",
+     "text": "Our team of technology-specific experts are dedicated to helping you advance your organization towards increasing excellence and digital maturity."
+    },
+    {
+     "type": "heading",
+     "text": "Innovative Tools"
+    },
+    {
+     "type": "p",
+     "text": "Utilize our proprietary software platforms developed to give you the candidates, tools, and connections you need to take your business to unprecedented levels."
+    },
+    {
+     "type": "heading",
+     "text": "Latest news"
+    }
+   ]
+  },
+  "careers": {
+   "title": "Careers",
+   "body": [
+    {
+     "type": "p",
+     "text": "Cannot find anything of interest? Send us your resume in any case, let us know your interest and we'll get in touch if we find a match."
+    },
+    {
+     "type": "heading",
+     "text": "Latest Articles ..."
+    }
+   ]
+  }
+ },
+ "home": {
+  "titles": [
+   "Services You Can Trust",
+   "Achieve Your Goals with Strategy",
+   "Digital Transformation",
+   "Staffing and Talent",
+   "Managed Services",
+   "Software Development",
+   "Management Consulting",
+   "Enterprise Solutions",
+   "It All Starts With a consultation!",
+   "Speiron is not about services, It's about ‘YOU’! And your 'GROWTH'.",
+   "Why we are successful.",
+   "Top- Notch Technology",
+   "We understand our clients",
+   "Save businesses time and money."
+  ]
+ },
+ "faqs": [
+  {
+   "q": "Do you have a digital assessment model?",
+   "a": "Yes, we do. Glad you asked! Please send us a connection and we will be glad to help you along with the assessment. It is free and online - and is intended to provide great insights into your digital maturity."
+  },
+  {
+   "q": "What does a tech staffing company do?",
+   "a": "Technology staffing organizations, usually referred to as recruitment agencies or employment businesses, offer the service of matching qualified job candidates with qualified firms by either assisting employers in identifying competent people or assisting job seekers in their search for suitable positions."
+  },
+  {
+   "q": "What are the types of staffing and placements do you provide?",
+   "a": "We provide the following. Contract or Temporary Basis Temporary-to-hire Contract-to-hire Direct-hire In the case of temporary or contract services, the staffing firm engages the talent as an employee and assigns the worker to client businesses to accomplish projects and other activities. Candidates frequently receive consultant benefits when they join the employment firm as employees. With the direct hire service, the staffing organization searches a large talent pool for the best match before selecting a candidate for a client company. The client company engages the candidate as a direct empl"
+  },
+  {
+   "q": "Who is my employer when I am on assignment for a Speiron customer?",
+   "a": "No matter who your clients are, Speiron is always your employer. Your primary point of contact for any job assignments or employment concerns is your committed Account Manager."
+  },
+  {
+   "q": "What are your on-site services?",
+   "a": "We can provide an experienced on-site technical recruiter and program manager to manage the entire search-to-hire cycle for companies who suffer spikes in high volume hiring. This not only makes it possible for you to streamline the internal hiring process, but it also allows you to significantly cut internal staff time, lower placement costs, and boost productivity. Throughout the process, all Speiron products, services, and talent database are fully accessible."
+  },
+  {
+   "q": "What are your fees?",
+   "a": "We pride ourselves in delivering the best value for our fees. We simply charge a competitive percentage of the basic wage for direct hires; there are no additional costs for commissions or bonuses. By offering an hourly fee for hours performed and having it approved by our clients, we employ fair markups for temporary hires. The payroll taxes, insurance premiums, and health benefits are all included in this hourly rate."
+  },
+  {
+   "q": "What professional services do you offer?",
+   "a": "We offer our software company clients, technology and management consulting, data center storage, Network Operations Center and services, and whole gamut of software engineering services with our partners and sister companies. We started our professional as engineers and we will never stop being one, anytime!"
+  }
+ ],
+ "posts": [
+  {
+   "slug": "the-4-models-of-outsourcing-choose-the-one-that-suits-you",
+   "title": "The 4 Models of Outsourcing: Choose the one that suits you.",
+   "date": "2023-06-10",
+   "body": [
+    {
+     "type": "p",
+     "text": "Fortunately, outsourcing some business processes presents a part of the solution to more and more companies who cannot afford to retain full time employees. To understand how it works, we need to first understand the four models of outsourcing:"
+    },
+    {
+     "type": "li",
+     "text": "Insourcing – Using a team of experts in the related field within your company to handle the specific tasks"
+    },
+    {
+     "type": "li",
+     "text": "Outsourcing – Delegating the specific tasks to a third-party company and/or consulting firm"
+    },
+    {
+     "type": "li",
+     "text": "Onshoring – Using local or in-country companies to fulfill your outsourcing needs"
+    },
+    {
+     "type": "li",
+     "text": "Offshoring – Turning toward the foreign or overseas-based companies to fulfill your outsourcing needs"
+    },
+    {
+     "type": "p",
+     "text": "These four models are categorized as onshore insourcing, onshore outsourcing, offshore insourcing, and offshore outsourcing. Any of these models are simpler to execute if we understand the differences in each concept."
+    },
+    {
+     "type": "heading",
+     "text": "Which is the Best Model for Your Business?"
+    },
+    {
+     "type": "p",
+     "text": "The predominant workforce model implemented by businesses is typically insourcing. However, in the current context of lockdown measures necessitating remote work, insourcing loses some of its advantages, such as direct communication and supervision. Consequently, exploring outsourcing options becomes worthwhile. Numerous outsourcing companies in emerging economies, such as the Philippines, offer cost-effective labor services, resulting in substantial cost savings for businesses. Additionally, outsourcing can generate new opportunities for both outsourcing and increased employment. The trade-off, however, lies in potential delays in service delivery due to time zone differences, with offshore outsourcing causing a half-day delay compared to the immediate response of an insourced team. Despite this, during a lockdown period characterized by limited or no service delivery, offshore outsourcing can prove to be an excellent alternative."
+    },
+    {
+     "type": "p",
+     "text": "It is crucial to thoroughly evaluate the optimal workforce model for your business since transitioning from an onshore insourced workforce to an offshore outsourced workforce necessitates training and familiarizing the team with their responsibilities. If the time and effort invested justify the cost savings, productivity gains, efficiency improvements, and overall peace of mind, offshore outsourcing can be the determining factor in the success or failure of your business."
+    },
+    {
+     "type": "heading",
+     "text": "Factors for Choosing an Outsourcing Model"
+    },
+    {
+     "type": "p",
+     "text": "Several considerations should be taken into account when deciding on the most suitable outsourcing model for your business:"
+    },
+    {
+     "type": "li",
+     "text": "Costs: Prioritize outsourcing if it can accomplish the task at a lower cost. If taxes in one country negate the cost savings, explore alternative locations offering government and tax incentives, such as the Philippines, which is conducive to outsourcing companies."
+    },
+    {
+     "type": "li",
+     "text": "Workforce: Assess whether the outsourced workforce possesses the necessary skills to perform the required tasks. While lower costs do not necessarily equate to a lower-quality workforce, it is essential to conduct due diligence and interviews among multiple service providers to identify the most qualified employees. Many outsourcing service providers offer affordable and flexible solutions, combining expertise with a proven track record."
+    },
+    {
+     "type": "li",
+     "text": "Time: If prompt response times are crucial to your business, prioritize insourcing. However, if time flexibility and delivery within a reasonable timeframe suffice, opt for outsourcing, whether onshore or offshore. Many outsourcing companies capitalize on time zone advantages by ensuring their workers are available in three eight-hour shifts, enabling 24-hour service provision worldwide."
+    },
+    {
+     "type": "li",
+     "text": "Quality: Onshore insourcing offers the benefit of quality control under close supervision. Nonetheless, by identifying a reliable, experienced, and trustworthy outsourcing company, you can ensure the successful completion of tasks. In instances where doubts exist regarding a specific provider's quality, it is advisable to explore other options."
+    },
+    {
+     "type": "p",
+     "text": "By carefully considering these factors, businesses can determine the most suitable outsourcing model that aligns with their specific needs and requirements."
+    }
+   ],
+   "excerpt": "Fortunately, outsourcing some business processes presents a part of the solution to more and more companies who cannot afford to retain full time employees. To understand how it works, we need to firs"
+  },
+  {
+   "slug": "managing-outsourcing-projects-for-success",
+   "title": "Managing outsourcing projects for success",
+   "date": "2023-06-10",
+   "body": [
+    {
+     "type": "heading",
+     "text": "Abstract"
+    },
+    {
+     "type": "p",
+     "text": "The offshore shift of work poses challenges for many companies, but it remains a crucial process for corporate success. This paper examines the growing trend of outsourcing and provides guidance to the audience on avoiding common pitfalls. Based on the author's extensive experience in managing projects in Asia and Latin America, a proven formula for project success is outlined. The paper highlights the complexities faced by project managers in outsourcing projects, which involve remote management, less developed organizations, and diverse cultures."
+    },
+    {
+     "type": "heading",
+     "text": "Summary"
+    },
+    {
+     "type": "p",
+     "text": "Outsourcing projects typically involve remote management, engagement with less developed organizations, and interaction with diverse cultures. These factors increase complexity and present greater challenges for project managers compared to purely domestic projects. This paper addresses the common challenges and pitfalls that arise in outsourcing projects and offers a time-tested outsourcing approach that has proven effective in low-cost locations such as China, India, Southeast Asia, and Latin America."
+    },
+    {
+     "type": "heading",
+     "text": "Factors Driving Outsourcing:"
+    },
+    {
+     "type": "p",
+     "text": "Overseas companies enjoy lower operational costs in addition to low direct labor costs. The factors driving outsourcing include lower overhead expenses, reduced front office personnel, less comprehensive and enforceable regulatory frameworks related to safety, labor, and environment, longer working hours of foreign workers in Asian countries (with a common 70+ hour work week), government incentives and financial assistance provided to local businesses in developing countries, lower material, rental, and real estate costs, the absence of capital investment in automation due to low labor rates, favorable currency exchange rates, the opportunity to sell products/services in the local market, and the need for North American companies to follow their customers overseas in order to provide local goods and services, as failure to do so may result in the loss of key customers."
+    },
+    {
+     "type": "heading",
+     "text": "Challenges to Outsourcing and Hidden Costs"
+    },
+    {
+     "type": "p",
+     "text": "During the outsourcing transition, organizations face numerous obstacles and hidden costs. Major challenges include a significant decrease in productivity, often by a factor of 2.4 in low-cost regions, with productivity levels taking over a year to reach 90% of pre-outsourcing levels. Most organizations underestimate this impact. Poor material control systems in overseas organizations lead to frequent product shortages and delayed deliveries. Time zone differences, such as the 12-13 hour gap between East Asia and North American Eastern Time, hinder critical communication for most of the workday, requiring early morning and night work and reducing free time. Most overseas businesses have inadequate accounting systems, making it difficult to obtain accurate financial data and assess the financial health of potential partners. Quality assurance and control systems are generally insufficient, resulting in noncompliant and defective product and service deliveries, requiring more costly incoming inspection and process monitoring by the receiver. Retaining skilled labor is challenging, with high turnover rates reaching as high as 80% in countries like India. Cultural and communication issues, particularly in diverse Asian cultures, can lead to difficulties and setbacks if cultural sensitivity is lacking. Late deliveries are common, especially during project startups, often necessitating costly air shipments and increasing freight costs by 5-9%. Unforeseen problems may require unexpected travel, driving up costs. Placing personnel overseas under expatriate packages can cost up to $500K/year. Inadequate resources to support both overseas and domestic operations simultaneously, along with a lack of necessary skills, pose additional challenges for some organizations, requiring the involvement of outside help or consultants, thereby adding to the overall cost."
+    },
+    {
+     "type": "heading",
+     "text": "Success Factors"
+    },
+    {
+     "type": "p",
+     "text": "The paper presents time-tested approaches that ensure outsourcing project success, with a strong emphasis on due diligence. Extensive research is essential to identify the optimal region and suitable business partner. Many organizations make the mistake of being infatuated with the lowest price alternative without considering the total cost, resulting in negative consequences. It is recommended to involve experts early in the project to avoid major problems and ensure success."
+    }
+   ],
+   "excerpt": "The offshore shift of work poses challenges for many companies, but it remains a crucial process for corporate success. This paper examines the growing trend of outsourcing and provides guidance to th"
+  }
+ ]
+}
