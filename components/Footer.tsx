@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Mail, Phone } from "lucide-react";
-import { company, services } from "@/lib/site";
+import { MessageSquare } from "lucide-react";
+import { services } from "@/lib/site";
 import { Button } from "./ui";
 
 const pages = [
@@ -44,12 +44,9 @@ export default function Footer() {
           <p className="mt-4 text-sm">
             Technology staffing, managed services and engineering — built around your growth.
           </p>
-          <a href={`mailto:${company.email}`} className="mt-3 flex items-center gap-2 text-sm hover:text-accent">
-            <Mail className="h-4 w-4" /> {company.email}
-          </a>
-          <a href={`tel:${company.phone}`} className="mt-1 flex items-center gap-2 text-sm hover:text-accent">
-            <Phone className="h-4 w-4" /> {company.phone}
-          </a>
+          <Link href="/contact" className="mt-3 inline-flex items-center gap-2 text-sm hover:text-accent">
+            <MessageSquare className="h-4 w-4" /> Get in touch via our form
+          </Link>
         </div>
 
         <div>

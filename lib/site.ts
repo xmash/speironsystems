@@ -12,8 +12,6 @@ export const company = {
   name: "Speiron",
   full: "Speiron Systems",
   tagline: "Services You Can Trust",
-  email: "info@speironsystems.com",
-  phone: "+1 (408) 555-0140",
   promo: "Speiron is not about services — it's about YOU and your GROWTH.",
 };
 

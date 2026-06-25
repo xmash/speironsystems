@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { ArrowRight, Mail, Phone, MessageSquare, Clock, MapPin } from "lucide-react";
+import { ArrowRight, MessageSquare, Briefcase, Clock, MapPin } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import { SectionHeading } from "@/components/ui";
 import { CardGrid } from "@/components/cards";
 import { contactReasons } from "@/lib/page-content";
-import { company, services } from "@/lib/site";
+import { services } from "@/lib/site";
 
 export const metadata = { title: "Contact — Speiron Systems" };
 
@@ -37,14 +37,13 @@ export default function ContactPage() {
           <div>
             <h2 className="text-2xl font-bold text-ink">Talk to Speiron</h2>
             <p className="mt-3 text-base leading-relaxed text-ink-soft">
-              Your dedicated account manager is your primary point of contact for assignments and employment
-              questions — reach out any time.
+              Use the form to reach us — your dedicated account manager is your primary point of contact for
+              assignments and employment questions once we connect.
             </p>
             <div className="mt-8 space-y-5">
               {[
-                { icon: Mail, label: "Email", value: company.email, href: `mailto:${company.email}` },
-                { icon: Phone, label: "Phone", value: company.phone, href: `tel:${company.phone}` },
-                { icon: MessageSquare, label: "Careers", value: "View open roles", href: "/careers" },
+                { icon: MessageSquare, label: "Enquiries", value: "Send a message below", href: "#contact-form" },
+                { icon: Briefcase, label: "Careers", value: "View open roles", href: "/careers" },
               ].map((c) => (
                 <a key={c.label} href={c.href} className="group flex items-center gap-4">
                   <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-brand/10 text-brand">
@@ -85,7 +84,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-slate-100 bg-white p-8 shadow-sm">
+          <div id="contact-form" className="rounded-2xl border border-slate-100 bg-white p-8 shadow-sm">
             <h2 className="text-xl font-semibold text-ink">Send us a message</h2>
             <p className="mt-2 text-sm text-ink-soft">
               Share a few details and we&apos;ll route you to the right team.
