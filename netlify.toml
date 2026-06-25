@@ -1,0 +1,11 @@
+# Speiron Systems — Netlify deploy config
+# Next.js 16: https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/
+
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Netlify auto-detects Next.js and applies the OpenNext adapter.
+# Do not set `publish` here; the runtime handles output paths.

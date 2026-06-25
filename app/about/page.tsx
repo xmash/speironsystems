@@ -1,26 +1,28 @@
 import PageHero from "@/components/PageHero";
-import ContentBlocks from "@/components/ContentBlocks";
 import { SectionHeading, Button } from "@/components/ui";
-import { pages, jobs } from "@/lib/content";
+import { CardGrid, CtaBanner, TestimonialCard } from "@/components/cards";
+import { aboutExpertise, aboutTestimonials } from "@/lib/page-content";
+import { jobs } from "@/lib/content";
+import { whyPoints } from "@/lib/site";
+import { CheckCircle2 } from "lucide-react";
 
 export const metadata = { title: "About Us — Speiron Systems" };
 
 const stats = [
-  { n: `${jobs.length}`, l: "Open roles" },
+  { n: "20+", l: "Years in digital transformation" },
+  { n: `${jobs.length}`, l: "Open roles today" },
   { n: "6", l: "Service lines" },
   { n: "100%", l: "Client-tailored" },
-  { n: "24/7", l: "Support" },
 ];
 
 export default function AboutPage() {
-  const about = pages["about-us"];
-
   return (
     <>
       <PageHero
         eyebrow="About us"
         title="Well-baked strategies to reach your staffing goals"
-        subtitle="Speiron specializes in technology staffing — providing temporary and long-term solutions, and engineering innovative solutions to real problems."
+        subtitle="Speiron specializes in technology staffing — temporary and long-term placements, Oracle and Salesforce expertise, and engineering teams built around your growth."
+        crumb="About"
       />
 
       <section className="py-16">
@@ -37,22 +39,66 @@ export default function AboutPage() {
       </section>
 
       <section className="pb-20">
-        <div className="container-x max-w-3xl">
-          <SectionHeading eyebrow="Our story" title="Engineering innovative solutions to real problems" />
-          <div className="mt-6">
-            {about?.body?.length ? (
-              <ContentBlocks blocks={about.body} />
-            ) : (
-              <p className="text-ink-soft">Content coming soon.</p>
-            )}
+        <div className="container-x">
+          <SectionHeading
+            eyebrow="Our story"
+            title="Engineering innovative solutions to real problems"
+            intro="While Oracle and Salesforce are our primary areas of expertise, we help clients of every size find top talent in application development, data management, UI/UX, project management, middleware, network infrastructure, cyber security, DevOps, mobility, machine learning, and AI."
+          />
+          <div className="mt-12">
+            <CardGrid items={aboutExpertise} columns={3} />
           </div>
-          <div className="mt-10">
+        </div>
+      </section>
+
+      <section className="bg-navy py-20">
+        <div className="container-x">
+          <SectionHeading
+            light
+            center
+            eyebrow="Why clients choose us"
+            title="A trustworthy partner makes the journey sweeter"
+          />
+          <div className="mt-12 grid gap-6 sm:grid-cols-3">
+            {whyPoints.map((w) => (
+              <div key={w.title} className="rounded-2xl bg-white/5 p-7 ring-1 ring-white/10">
+                <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent text-white">
+                  <CheckCircle2 className="h-5 w-5" />
+                </div>
+                <h3 className="mt-5 text-base font-semibold text-white">{w.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-white/70">{w.body}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20">
+        <div className="container-x">
+          <SectionHeading
+            center
+            eyebrow="Real-life results"
+            title="We generate results for our customers"
+            intro="Clients and partners who've worked with Speiron — in staffing, consulting, and delivery."
+          />
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {aboutTestimonials.map((t) => (
+              <TestimonialCard key={t.name} t={t} />
+            ))}
+          </div>
+          <div className="mt-10 flex justify-center">
             <Button href="/contact" variant="accent">
-              Work with us
+              Start a conversation
             </Button>
           </div>
         </div>
       </section>
+
+      <CtaBanner
+        title="Are you prepared to act?"
+        body="Want to increase the range of your skills or scale your team? You've arrived at the proper place — let's get a move on."
+        label="Book a consultation"
+      />
     </>
   );
 }

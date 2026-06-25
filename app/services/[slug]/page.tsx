@@ -2,10 +2,10 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import PageHero from "@/components/PageHero";
-import ContentBlocks from "@/components/ContentBlocks";
-import { Button } from "@/components/ui";
+import { SectionHeading } from "@/components/ui";
+import { CardGrid, CtaBanner } from "@/components/cards";
 import { services } from "@/lib/site";
-import { pages } from "@/lib/content";
+import { serviceDetails } from "@/lib/page-content";
 
 export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
@@ -22,7 +22,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const svc = services.find((s) => s.slug === slug);
   if (!svc) notFound();
 
-  const body = pages[slug]?.body ?? [];
+  const detail = serviceDetails[slug];
   const others = services.filter((s) => s.slug !== slug);
 
   return (
@@ -32,7 +32,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <section className="py-16">
         <div className="container-x grid gap-12 lg:grid-cols-3">
           <div className="lg:col-span-2">
-            <div className="mb-2 flex items-center gap-3">
+            <div className="mb-8 flex items-center gap-3">
               <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-brand/10 text-brand">
                 <svc.icon className="h-5 w-5" />
               </span>
@@ -41,23 +41,27 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               </span>
             </div>
 
-            {body.length ? (
-              <ContentBlocks blocks={body} />
-            ) : (
-              <p className="mt-4 text-ink-soft">{svc.excerpt}</p>
-            )}
+            {detail ? (
+              <>
+                <p className="text-lg leading-relaxed text-ink-soft">{detail.intro}</p>
 
-            <div className="mt-12 rounded-2xl bg-navy p-8 text-white">
-              <h3 className="text-xl font-semibold">Let&apos;s talk about {svc.title.toLowerCase()}</h3>
-              <p className="mt-2 text-sm text-white/80">
-                Start with a consultation — we&apos;ll tailor an approach to your goals.
-              </p>
-              <div className="mt-5">
-                <Button href="/contact" variant="accent">
-                  Book a consultation <ArrowRight className="h-4 w-4" />
-                </Button>
-              </div>
-            </div>
+                <div className="mt-14">
+                  <SectionHeading eyebrow="Key capabilities" title="What sets this service apart" />
+                  <div className="mt-8">
+                    <CardGrid items={detail.highlights} columns={3} />
+                  </div>
+                </div>
+
+                <div className="mt-14">
+                  <SectionHeading eyebrow="In depth" title={`${svc.title} at Speiron`} />
+                  <div className="mt-8">
+                    <CardGrid items={detail.capabilities} columns={2} />
+                  </div>
+                </div>
+              </>
+            ) : (
+              <p className="text-lg leading-relaxed text-ink-soft">{svc.excerpt}</p>
+            )}
           </div>
 
           <aside className="lg:sticky lg:top-28 lg:self-start">
@@ -86,6 +90,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </aside>
         </div>
       </section>
+
+      {detail && (
+        <CtaBanner title={detail.ctaTitle} body={detail.ctaBody} label="Book a consultation" />
+      )}
     </>
   );
 }
